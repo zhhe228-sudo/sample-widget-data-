@@ -1,11 +1,10 @@
 {
   "doneToday": {
-    "count": 11,
+    "count": 10,
     "date": "2026-11-17",
     "regions": [
       "宁阳",
       "长清",
-      "莱芜",
       "濮阳",
       "河津",
       "阳泉矿区",
@@ -59,7 +58,7 @@
     "urgent": 0
   },
   "total": 24,
-  "updatedAt": "2026-11-17T12:52:40+08:00",
-  "updatedLabel": "11-17 12:52",
+  "updatedAt": "2026-11-17T18:29:05+08:00",
+  "updatedLabel": "11-17 18:29",
   "version": 1
 }
