@@ -1,8 +1,12 @@
 {
   "doneToday": {
-    "count": 0,
+    "count": 3,
     "date": "2026-11-17",
-    "regions": []
+    "regions": [
+      "宁阳",
+      "长清",
+      "莱芜"
+    ]
   },
   "importQueue": {
     "count": 0
@@ -15,13 +19,9 @@
   "running": {
     "byInstrument": [
       {
-        "count": 3,
+        "count": 0,
         "name": "006",
-        "regions": [
-          "宁阳",
-          "长清",
-          "莱芜"
-        ]
+        "regions": []
       },
       {
         "count": 4,
@@ -50,11 +50,8 @@
         ]
       }
     ],
-    "count": 12,
+    "count": 9,
     "regions": [
-      "宁阳",
-      "长清",
-      "莱芜",
       "濮阳",
       "张店",
       "北湖",
@@ -68,7 +65,7 @@
     "urgent": 0
   },
   "total": 23,
-  "updatedAt": "2026-11-17T00:27:01+08:00",
-  "updatedLabel": "11-17 00:27",
+  "updatedAt": "2026-11-17T08:51:25+08:00",
+  "updatedLabel": "11-17 08:51",
   "version": 1
 }
