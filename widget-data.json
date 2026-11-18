@@ -1,7 +1,7 @@
 {
   "doneToday": {
     "count": 0,
-    "date": "2026-11-18",
+    "date": "2026-11-19",
     "regions": []
   },
   "importQueue": {
@@ -47,7 +47,7 @@
     "urgent": 0
   },
   "total": 24,
-  "updatedAt": "2026-11-18T00:25:58+08:00",
-  "updatedLabel": "11-18 00:25",
+  "updatedAt": "2026-11-19T00:26:49+08:00",
+  "updatedLabel": "11-19 00:26",
   "version": 1
 }
