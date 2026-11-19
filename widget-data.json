@@ -8,8 +8,15 @@
     "count": 0
   },
   "pending": {
-    "count": 0,
-    "regions": [],
+    "count": 12,
+    "regions": [
+      "昌乐",
+      "临朐",
+      "榆林",
+      "聊城经开",
+      "章丘",
+      "凌源"
+    ],
     "urgent": 0
   },
   "running": {
@@ -39,8 +46,8 @@
     "regions": [],
     "urgent": 0
   },
-  "total": 22,
-  "updatedAt": "2026-11-19T15:26:41+08:00",
-  "updatedLabel": "11-19 15:26",
+  "total": 34,
+  "updatedAt": "2026-11-19T17:26:10+08:00",
+  "updatedLabel": "11-19 17:26",
   "version": 1
 }
