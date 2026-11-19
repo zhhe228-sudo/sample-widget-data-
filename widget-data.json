@@ -20,11 +20,9 @@
         "regions": []
       },
       {
-        "count": 1,
+        "count": 0,
         "name": "478",
-        "regions": [
-          "张店"
-        ]
+        "regions": []
       },
       {
         "count": 0,
@@ -32,22 +30,17 @@
         "regions": []
       },
       {
-        "count": 1,
+        "count": 0,
         "name": "520",
-        "regions": [
-          "西平"
-        ]
+        "regions": []
       }
     ],
-    "count": 2,
-    "regions": [
-      "张店",
-      "西平"
-    ],
+    "count": 0,
+    "regions": [],
     "urgent": 0
   },
-  "total": 24,
-  "updatedAt": "2026-11-19T00:26:49+08:00",
-  "updatedLabel": "11-19 00:26",
+  "total": 22,
+  "updatedAt": "2026-11-19T15:26:41+08:00",
+  "updatedLabel": "11-19 15:26",
   "version": 1
 }
